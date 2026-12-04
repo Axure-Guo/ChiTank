@@ -4,6 +4,9 @@
 
 [🎮 Play Online](http://www.guochi.org/ChiTank/) · [📖 Project Archive](https://github.com/Axure-Guo/ChiTank)
 
+<img width="960" height="895" alt="战斗中" src="https://github.com/user-attachments/assets/603a5de9-20cc-4921-aa8e-2d7713f1a8d5" />
+
+
 ## About
 
 - **Title**: Finale 2026
